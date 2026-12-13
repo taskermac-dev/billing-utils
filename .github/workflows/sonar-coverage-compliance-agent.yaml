@@ -2,7 +2,7 @@ name: sonar-coverage-compliance-agent
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch:
 permissions:
   contents: read
